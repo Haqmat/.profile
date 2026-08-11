@@ -1,6 +1,6 @@
-# Haqmat Manufacturing PLC
+# Haqmat PLC
 
-Haqmat Manufacturing PLC is a grain processing and flour production company transitioning from paper-based record-keeping to a unified digital platform. This organization hosts the tools and resources developed to manage the entire business lifecycle, from grain procurement to final sales.
+Haqmat PLC is a grain processing and flour production company transitioning from paper-based record-keeping to a unified digital platform. This organization hosts the tools and resources developed to manage the entire business lifecycle, from grain procurement to final sales.
 
 ## What We Do
 
